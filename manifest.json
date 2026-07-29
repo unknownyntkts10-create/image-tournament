@@ -1,0 +1,29 @@
+{
+  "name": "Image Tournament",
+  "short_name": "ImgTourney",
+  "description": "Turnamen gambar offline ala sepak bola — 100% lokal, tanpa server, tanpa internet.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["utilities", "photo"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

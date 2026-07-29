@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Image Tournament</title>
+<meta name="theme-color" content="#0b0b0d">
+<meta name="description" content="Turnamen gambar offline - pilih gambar terbaikmu seperti turnamen sepak bola">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="nav-home" title="Beranda">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 6.6L21 10l-5 4.3L17.5 21 12 17.3 6.5 21 8 14.3 3 10l6.6-1.4L12 2z" fill="currentColor"/></svg>
+        <span>Image Tournament</span>
+      </button>
+      <nav class="nav-actions" id="nav-actions"><!-- filled by JS depending on state --></nav>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <div id="modal-root"></div>
+
+  <!--
+    Plain classic scripts on purpose (no type="module"): browsers block
+    ES module scripts from loading other local module files when the page
+    is opened via file:// (double-click), which left the app blank. These
+    load in order and expose window.DB / window.Tournament as globals.
+  -->
+  <script src="js/db.js"></script>
+  <script src="js/tournament.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
