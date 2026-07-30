@@ -9,11 +9,11 @@ const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./css/style.css",
-  "./js/main.js",
-  "./js/db.js",
-  "./js/tournament.js",
-  "./icons/icon.svg",
+  "./style.css",
+  "./main.js",
+  "./db.js",
+  "./tournament.js",
+  "./icon.svg",
 ];
 
 self.addEventListener("install", (event) => {
